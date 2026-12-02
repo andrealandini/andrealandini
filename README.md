@@ -24,7 +24,9 @@ measure risk.
 </table>
 
 <!-- ░░░ LIVE TICKER ░░░ -->
+<!-- Ticker disabled (workflow "Update Ticker" is off). To re-enable, restore the line below:
 <img src="./ticker.svg" alt="live market ticker" width="100%"/>
+-->
 
 ---
  
